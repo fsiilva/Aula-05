@@ -1,0 +1,249 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  color: #333;
+  display: flex;
+}
+
+.container-welcome {
+  width: 40%;
+  background-color: gray;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.container-welcome h1 {
+  font-size: 2.5rem;
+  color: #fff;
+  margin-bottom: 20px;
+}
+.container-welcome p {
+  font-size: 12px;
+  color: #fff;
+  margin-bottom: 10px;
+  max-width: 60%;
+}
+
+.container-welcome a {
+  text-decoration: none;
+  color: #fff;
+  background-color: none;
+  padding: 20px;
+  border-radius: 10px;
+}
+.container-welcome button {
+  text-decoration: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 50px;
+  background-color: transparent;
+  border: 1px solid #fff;
+}
+
+.container-create-account {
+  width: 80%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.container-create-account h1 {
+  font-size: 2.5rem;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+  max-width: 400px;
+  margin: 0 auto;
+}
+.container-create-account p {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+}
+.container-create-account a {
+  text-decoration: none;
+  color: #333;
+  background-color: none;
+  padding: 20px;
+}
+.form-create-account div {
+  font-size: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 5px;
+  padding: 10px;
+}
+
+.social-media-title {
+  font-size: 3rem;
+  color: #333;
+  margin-bottom: 20px;
+  text-align: center;
+  width: 100%;
+}
+.form-create-account label {
+  color: #333;
+  margin-bottom: 5px;
+  width: 400px;
+  font-size: 14px;
+}
+.form-create-account input {
+  padding: 15px;
+  border-radius: 5px;
+  border: 0 solid #ccc;
+  width: 400px;
+  font-size: 14px;
+}
+.form-create-account button {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 50px;
+  background-color: #333;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  align-items: center;
+  width: 100%;
+  padding: 15px 60px;
+}
+.form-icones {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #ffffff;
+  padding: 2px;
+  border-radius: 5px;
+}
+
+.form-icones .icon img {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.form-icones label {
+  display: none;
+}
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+/* Ajustes gerais */
+body {
+  flex-wrap: wrap; /* permite quebrar os blocos em telas pequenas */
+}
+
+/* --- Desktop grande (padrão) --- */
+.container-welcome {
+  width: 40%;
+}
+.container-create-account {
+  width: 60%;
+}
+
+/* --- Tablets --- */
+@media (max-width: 1024px) {
+  .container-welcome {
+    width: 100%;
+    height: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+
+  .container-create-account {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+  }
+
+  .form-create-account label,
+  .form-create-account input {
+    width: 100%;
+    max-width: 500px;
+  }
+}
+
+/* --- Smartphones médios --- */
+@media (max-width: 768px) {
+  .container-welcome h1 {
+    font-size: 2rem;
+  }
+
+  .container-welcome p {
+    font-size: 14px;
+    max-width: 80%;
+  }
+
+  .container-create-account h1 {
+    font-size: 2rem;
+  }
+
+  .form-create-account input {
+    padding: 12px;
+    font-size: 13px;
+  }
+
+  .form-create-account button {
+    font-size: 13px;
+    padding: 12px 40px;
+  }
+}
+
+/* --- Smartphones pequenos --- */
+@media (max-width: 480px) {
+  body {
+    flex-direction: column;
+  }
+
+  .container-welcome {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .container-welcome h1 {
+    font-size: 1.5rem;
+  }
+
+  .container-welcome p {
+    font-size: 12px;
+    max-width: 100%;
+  }
+
+  .container-create-account {
+    width: 100%;
+    padding: 15px;
+  }
+
+  .container-create-account h1 {
+    font-size: 1.5rem;
+  }
+
+  .form-create-account label,
+  .form-create-account input {
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .form-create-account button {
+    width: 100%;
+    font-size: 12px;
+    padding: 10px;
+  }
+}

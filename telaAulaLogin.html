@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tela Login</title>
+    <link rel="stylesheet" href="styleLogin.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <form>
+      <h1>Bem-vindo de volta</h1>
+
+      <div class="container-input">
+        <label for="email">Email</label>
+        <input type="email" name="email" id="email" placeholder="e-mail" />
+      </div>
+
+      <div class="container-input">
+        <label for="senha">Senha</label>
+        <input type="password" name="senha" id="senha" placeholder="senha" />
+      </div>
+
+      <div class="container-checkbox">
+        <div class="content-checkbox">
+          <input type="checkbox" name="lembrar" id="lembrar" />
+          <label for="lembrar">Lembrar-me</label>
+        </div>
+
+        <a href="#">Esqueceu a senha?</a>
+      </div>
+
+      <button type="submit">Entrar</button>
+
+      <p>Ainda não tem uma conta? <a href="#">Cadastre-se</a></p>
+    </form>
+  </body>
+</html>
